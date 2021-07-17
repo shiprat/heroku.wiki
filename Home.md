@@ -4,7 +4,9 @@ This is the Application for ordering item.
 
 Development Setup:
 User git clone option with repo link git clone https://github.com/shiprat/heroku.git.
+
 The first time run npm install.
+
 And then use npm star to run the app.
 
 Dependency Projects:
