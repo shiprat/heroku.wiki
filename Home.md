@@ -8,7 +8,7 @@ User git clone option with repo link git clone https://github.com/shiprat/heroku
 
 The first time run npm install.
 
-And then use npm star to run the app.
+And then use npm start to run the app.
 
 Dependency Projects:
 
